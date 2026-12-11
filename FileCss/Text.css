@@ -1,0 +1,54 @@
+ p{
+        font-family:arial;
+        margion-top:0px;
+        margin-bottom: 0px;;
+    }
+    .Head{
+       
+        font-weight:bold;
+        font-size:18px;
+        width:280px;
+        line-height:24px;
+        margin-bottom:5px;
+
+    }
+    .Stats{
+       
+        font-size:14px;
+        color:rgb(96,96,96);
+       
+    }  
+    .Channel{
+    
+        font-size:14px;
+        color:rgb(96,96,96);
+      
+        margin-bottom:20px;
+        
+    }
+    .Main{
+       
+
+        font-size:14px;
+        color: rgb(96,96,96);
+        width: 280px;
+        line-height: 22px;;
+
+    }
+    .Apple{
+        margin-top:50px;
+        font-size:14px;
+        background-color: rgb(227,65,64);
+        color:white;
+        text-align: center;
+        padding-top:20px;
+        padding-bottom:20px;
+       
+    }
+    .example{
+        cursor: pointer;
+    }
+    .example:hover{
+         text-decoration: underline;
+    }
+
